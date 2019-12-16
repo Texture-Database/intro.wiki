@@ -12,7 +12,11 @@
 3. plan for large scale database
 
 how to implement
+
 program for implementation
+
 calculate time 
+
 calculate money
+
 
